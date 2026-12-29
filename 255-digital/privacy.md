@@ -8,9 +8,11 @@ The watch face uses Garmin fitness, profile and device data to display your sele
 
 ## Optional weather
 
-Weather is off by default. Choosing Weather for either field allows the face to use the last location available from Garmin and send latitude and longitude rounded to two decimal places to Open-Meteo to retrieve local forecasts. Requests normally occur every 30 minutes and may occur sooner after travel or manual refresh. Open-Meteo may process the connection’s IP address for technical purposes. See [Open-Meteo’s privacy terms](https://open-meteo.com/en/terms). The face may also display Garmin weather as a fallback.
+In version 0.3.15, Simple Weather appears by default and uses Garmin weather until you enable Open-Meteo. With your confirmation, the face sends the last available GPS or Garmin weather station coordinates rounded to two decimal places to Open-Meteo for forecasts. Requests normally occur every 30 minutes and may occur sooner after travel or manual refresh. Open-Meteo may process the connection’s IP address for technical purposes. See [Open-Meteo’s privacy terms](https://open-meteo.com/en/terms). The face may also display Garmin weather as a fallback.
 
-The watch stores the approximate location and forecast locally. To stop scheduled requests and delete both from the watch face, choose a different metric for each field set to Weather. This does not erase data already processed by Open-Meteo.
+The watch face stores the approximate location and forecast locally. To withdraw consent and clear the Open-Meteo location and forecast, select **Garmin only** in the Weather menu. To stop scheduled requests and delete both from the watch face, choose a different metric for each field set to Weather or Simple Weather. This does not erase data already processed by Open-Meteo.
+
+In version 0.3.8, weather was off by default. Selecting Weather allowed the watch face to send the last available Garmin location rounded to two decimal places to Open-Meteo.
 
 ## Support
 
